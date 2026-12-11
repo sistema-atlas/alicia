@@ -23,7 +23,7 @@ Legenda: **L** leitura, **S** aprovação simples, **R** aprovação reforçada.
 | `get-calendars` | Agendas da conta | L |
 | `get-calendar-events` | Agendamentos e faltas | L. Obrigatórios `startTime` e `endTime` (milissegundos) e um de `calendarId`, `userId` ou `groupId` |
 
-Receitas de cada número: `atlas-relatorios-e-dashboards`, `references/calculos.md`. Não copie as receitas para cá.
+Receitas de cada número: `atlas-relatorios-e-dashboards`, `conhecimento:atlas-relatorios-e-dashboards/calculos`. Não copie as receitas para cá.
 
 ## Copiar configuração: leitura na origem e no destino
 

@@ -9,16 +9,18 @@ metadata:
 
 # Relatórios e painéis
 
+Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre, com ou sem o conector de conhecimento). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
+
 Responde "como estão os números" lendo a conta pelo conector e calculando na conversa, e ensina ou monta os painéis nativos (Dashboards) e o relatório que chega por e-mail.
 
 ## Antes de começar
 
 **Jeito de responder:** curto, no máximo uma pergunta no fim, sem falar de ferramentas, modos ou permissões da sessão (se o conector faltar, uma linha pedindo para ligar o Atlas CRM e siga com o que der), sem emoji e sem exclamação.
 
-1. Leia `references/_comum/regras-de-seguranca.md` (sempre).
+1. Leia `conhecimento:comum/regras-de-seguranca` (sempre).
 2. Confirme a conta: `list_locations`, nome confirmado, `locationId` em toda chamada.
 3. Leia `get-location` uma vez: `timezone` (datas do período) e `currency` (valores).
-4. Para painel nativo ou relatório por e-mail, leia `references/_comum/navegador.md`.
+4. Para painel nativo ou relatório por e-mail, leia `conhecimento:comum/navegador`.
 
 ## O que esta skill faz
 
@@ -37,21 +39,21 @@ Responde "como estão os números" lendo a conta pelo conector e calculando na c
 
 | Tarefa | Caminho | Onde está |
 | --- | --- | --- |
-| Leads novos e por origem | MCP `search-contacts-advanced` | `references/calculos.md`, `references/operacoes.md` |
+| Leads novos e por origem | MCP `search-contacts-advanced` | `conhecimento:atlas-relatorios-e-dashboards/calculos`, `references/operacoes.md` |
 | Funil por etapa, criados, ganhos, perdidos, valor | MCP `get-pipelines`, `search-opportunity` | idem |
 | Receita recebida | MCP `list-transactions` (regras da skill `atlas-cobrancas-e-contratos`) | idem |
 | Agendamentos, comparecimento, faltas | MCP `get-calendars`, `get-calendar-events` | idem |
-| Tempo de resposta | Não há leitura confiável pelo MCP: painel nativo | `references/paineis-nativos.md` |
-| Entregar em tabela, artefato ou planilha | Na conversa | `references/entrega.md` |
-| Criar e editar painel nativo, widgets, filtros, compartilhar | Navegador: Painel de controle (`dashboard`) | `references/paineis-nativos.md`, `references/telas.md` |
-| Relatório agendado por e-mail | Navegador | `references/paineis-nativos.md` |
+| Tempo de resposta | Não há leitura confiável pelo MCP: painel nativo | `conhecimento:atlas-relatorios-e-dashboards/paineis-nativos` |
+| Entregar em tabela, artefato ou planilha | Na conversa | `conhecimento:atlas-relatorios-e-dashboards/entrega` |
+| Criar e editar painel nativo, widgets, filtros, compartilhar | Navegador: Painel de controle (`dashboard`) | `conhecimento:atlas-relatorios-e-dashboards/paineis-nativos`, `conhecimento:atlas-relatorios-e-dashboards/telas` |
+| Relatório agendado por e-mail | Navegador | `conhecimento:atlas-relatorios-e-dashboards/paineis-nativos` |
 
 Não existe operação no conector para criar, ler ou editar painéis nativos.
 
 ## Regras da área
 
 1. **Período primeiro.** Se o pedido não diz o período ("qual meu resultado?"), a primeira e única pergunta é o período, com sugestão: "De qual período: este mês até hoje, o mês passado ou outro?". Não calcule nada antes. Com período dito, use datas de início e fim no fuso da conta e repita o período na resposta.
-2. **Diga a definição e a data filtrada de cada número.** Ex.: "Leads novos = contatos pela data de criação"; "Ganhos = negócios pela data em que viraram ganho"; "Agendamentos = pela data da reunião". Fórmulas em `references/calculos.md`.
+2. **Diga a definição e a data filtrada de cada número.** Ex.: "Leads novos = contatos pela data de criação"; "Ganhos = negócios pela data em que viraram ganho"; "Agendamentos = pela data da reunião". Fórmulas em `conhecimento:atlas-relatorios-e-dashboards/calculos`.
 2b. **Tire os dados de teste.** Não conte contatos com tag `teste-assistente` nem com nome começando em `TESTE`, nem negócios com nome começando em `TESTE`. Diga na entrega "descontei os N registros marcados como teste" (receita em `calculos.md`).
 3. **Escolha o funil certo.** Contas costumam ter funis que não são vendas (suporte, entrega, reciclagem). Na conta de teste, a maior parte dos "ganhos" do mês era de um funil de tickets de suporte. Pergunte qual funil é de vendas se não estiver claro e use `pipelineId` sempre.
 4. **Uma chamada quando uma basta.** Contagem pelo total da resposta (`total` em contatos, `meta.total` em oportunidades, com `limit` 1). Funil por etapa: primeiro o total aberto do funil; se for 0, pare; se for até 100, uma chamada com `limit: 100` e agrupe por etapa na conversa; só acima de 100 conte etapa por etapa.
@@ -70,9 +72,9 @@ Não existe operação no conector para criar, ler ou editar painéis nativos.
 
 1. **Entender**: período (pergunte primeiro se faltar), depois o funil de vendas se houver mais de um. Uma pergunta por vez.
 2. **Ler o básico**: `get-location`, `get-pipelines`, `get-calendars`. Guarde IDs.
-3. **Calcular** cada indicador com a receita de `references/calculos.md`. Poucas chamadas: totais com `limit` 1; paginação só quando precisa agrupar.
+3. **Calcular** cada indicador com a receita de `conhecimento:atlas-relatorios-e-dashboards/calculos`. Poucas chamadas: totais com `limit` 1; paginação só quando precisa agrupar.
 4. **Conferir coerência**: ganhos não maiores que criados mais abertos do período anterior; soma das etapas igual ao total aberto.
-5. **Entregar** no formato de `references/entrega.md`: tabela curta, o que melhorou ou piorou, 1 a 3 leituras práticas.
+5. **Entregar** no formato de `conhecimento:atlas-relatorios-e-dashboards/entrega`: tabela curta, o que melhorou ou piorou, 1 a 3 leituras práticas.
 6. **Oferecer o próximo passo**: painel nativo para acompanhar sem pedir, ou relatório por e-mail.
 
 ## Outras áreas
@@ -81,7 +83,7 @@ Não existe operação no conector para criar, ler ou editar painéis nativos.
 - Corrigir origem dos leads (UTM, pixel, formulário): `atlas-rastreamento`.
 - Mexer no funil ou nas etapas: `atlas-funil-e-vendas`.
 - Agenda e lembretes para reduzir faltas: `atlas-agenda`.
-- Painel externo da Atlas embutido no Painel de controle: pedido para uma pessoa da Atlas (`references/_comum/glossario.md`).
+- Painel externo da Atlas embutido no Painel de controle: pedido para uma pessoa da Atlas (`conhecimento:comum/glossario`).
 - Outro pedido: devolva ao `atlas-atendente`.
 
 ## Entrega

@@ -41,7 +41,7 @@ Lugares onde o termo precisa ficar porque sem ele algo deixa de funcionar. Forma
 <!-- excecoes:inicio -->
 mcp.json | leadconnectorhq | endereço do conector; sem ele o conector não funciona (aprovado 11/11/2026)
 .mcp.json | leadconnectorhq | endereço do conector; sem ele o conector não funciona (aprovado 11/11/2026)
-skills/atlas-formularios/references/pesquisas-uma-por-tela.md | ghl | classes de CSS da plataforma (.ghl-*); sem elas o CSS não funciona (aprovado 11/11/2026)
+skills/conhecimento:atlas-formularios/pesquisas-uma-por-tela | ghl | classes de CSS da plataforma (.ghl-*); sem elas o CSS não funciona (aprovado 11/11/2026)
 _comum/termos-de-marca.md | * | a própria lista de termos (aprovado 11/11/2026)
 skills/*/references/_comum/termos-de-marca.md | * | cópia da lista em cada skill (aprovado 11/11/2026)
 <!-- excecoes:fim -->

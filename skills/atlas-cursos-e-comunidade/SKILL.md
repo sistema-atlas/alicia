@@ -9,15 +9,17 @@ metadata:
 
 # Cursos, comunidade e portal do cliente
 
+Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre, com ou sem o conector de conhecimento). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
+
 Monta e mantém a área de membros da conta do cliente: cursos com módulos e aulas, quizzes, ofertas e acessos de alunos, posts nos canais da comunidade e as configurações do portal.
 
 ## Antes de começar
 
 **Jeito de responder:** curto, no máximo uma pergunta no fim, sem falar de ferramentas, modos ou permissões da sessão (se o conector faltar, uma linha pedindo para ligar o Atlas CRM e siga com o que der), sem emoji e sem exclamação.
 
-1. Leia `references/_comum/regras-de-seguranca.md` (sempre) e `references/_comum/aprovacao.md`.
+1. Leia `conhecimento:comum/regras-de-seguranca` (sempre) e `references/_comum/aprovacao.md`.
 2. Confirme a conta: `list_locations`, nome confirmado com o cliente, `locationId` guardado para toda chamada.
-3. Para o que for de tela (vídeo da aula, criar grupo e canal, portal), leia `references/_comum/navegador.md`.
+3. Para o que for de tela (vídeo da aula, criar grupo e canal, portal), leia `conhecimento:comum/navegador`.
 
 ## O que esta skill faz
 
@@ -45,17 +47,17 @@ Monta e mantém a área de membros da conta do cliente: cursos com módulos e au
 | Ofertas (pacote de cursos, grátis ou paga) | MCP `list-offers`, `get-offer`, `create-offer`, `update-offer` | idem |
 | Liberar ou tirar acesso de um aluno | MCP `create-enrollment`, `delete-enrollment` | idem |
 | Quem tem acesso, progresso, aulas concluídas | MCP `list-enrollments`, `list-completions`, `list-bulk-progress` | idem |
-| Post em canal da comunidade | MCP `get-account`, `get-community-users`, `create-post` | idem e `references/comunidade.md` |
-| Vídeo ou arquivo da aula, certificado | Navegador | `references/telas.md` |
-| Criar grupo, canal, níveis, eventos, moderar membros | Navegador | `references/telas.md`, `references/comunidade.md` |
-| Portal do cliente (domínio, identidade, idioma, e-mail, link mágico, convite) | Navegador | `references/telas.md`, `references/portal-do-cliente.md` |
+| Post em canal da comunidade | MCP `get-account`, `get-community-users`, `create-post` | idem e `conhecimento:atlas-cursos-e-comunidade/comunidade` |
+| Vídeo ou arquivo da aula, certificado | Navegador | `conhecimento:atlas-cursos-e-comunidade/telas` |
+| Criar grupo, canal, níveis, eventos, moderar membros | Navegador | `conhecimento:atlas-cursos-e-comunidade/telas`, `conhecimento:atlas-cursos-e-comunidade/comunidade` |
+| Portal do cliente (domínio, identidade, idioma, e-mail, link mágico, convite) | Navegador | `conhecimento:atlas-cursos-e-comunidade/telas`, `conhecimento:atlas-cursos-e-comunidade/portal-do-cliente` |
 
 As operações de cursos exigem a versão 3 da API. O servidor do conector coloca o cabeçalho `Version` sozinho: não passe cabeçalho manual.
 
 ## Regras da área
 
-1. **Curso não tem rascunho pelo conector.** `create-course` e `update-course` não têm campo de visibilidade. O que fica fechado é o conteúdo: módulos, aulas e ofertas nascem com `visibility: draft`. Diga ao cliente: "o curso foi criado e o conteúdo está em rascunho; ninguém recebe acesso até haver oferta publicada ou liberação". Publicar módulo, aula ou oferta (`published`) é **aprovação reforçada** (`CONFIRMO PUBLICAÇÃO`). Esconder ou publicar o curso inteiro na biblioteca: tela (Assinaturas, `references/telas.md`).
-2. **Liberar e tirar acesso é por oferta, não por curso.** `create-enrollment` e `delete-enrollment` pedem `contactId` e `offerId`. Acesso dado pela oferta padrão (a que a tela cria sozinha) não aparece em `list-offers` e devolve 404 nas duas operações: **pelo conector não dá para liberar nem tirar esse acesso**. Diga isso e siga pela tela (Assinaturas, `references/telas.md`).
+1. **Curso não tem rascunho pelo conector.** `create-course` e `update-course` não têm campo de visibilidade. O que fica fechado é o conteúdo: módulos, aulas e ofertas nascem com `visibility: draft`. Diga ao cliente: "o curso foi criado e o conteúdo está em rascunho; ninguém recebe acesso até haver oferta publicada ou liberação". Publicar módulo, aula ou oferta (`published`) é **aprovação reforçada** (`CONFIRMO PUBLICAÇÃO`). Esconder ou publicar o curso inteiro na biblioteca: tela (Assinaturas, `conhecimento:atlas-cursos-e-comunidade/telas`).
+2. **Liberar e tirar acesso é por oferta, não por curso.** `create-enrollment` e `delete-enrollment` pedem `contactId` e `offerId`. Acesso dado pela oferta padrão (a que a tela cria sozinha) não aparece em `list-offers` e devolve 404 nas duas operações: **pelo conector não dá para liberar nem tirar esse acesso**. Diga isso e siga pela tela (Assinaturas, `conhecimento:atlas-cursos-e-comunidade/telas`).
 3. **Tirar acesso tira a oferta inteira.** `delete-enrollment` revoga também os outros cursos da mesma oferta. Diga quais cursos o aluno perde antes de pedir `CONFIRMO EXCLUSÃO`. A palavra é EXCLUSÃO, não ACESSO, porque apaga o registro de matrícula do aluno na oferta; ele não é usuário da conta (`CONFIRMO ACESSO` é só para usuários da equipe).
 4. **Liberar acesso para mais de 20 contatos** é escrita em massa: `CONFIRMO MASSA`, lotes pequenos.
 5. **Oferta paga é dinheiro.** Use só os tipos do describe: `free`, `onetime` (pagamento único) ou `subscription` (assinatura). Parcelado em X vezes não está no conector: diga isso e faça pela tela. Oferta paga pede `CONFIRMO COBRANÇA` repetindo valor, moeda e periodicidade. Ela só cobra se a conta tiver pagamento conectado. Nunca ligue `isLivePaymentMode: true` sem o cliente pedir.
@@ -74,7 +76,7 @@ As operações de cursos exigem a versão 3 da API. O servidor do conector coloc
 4. **Pré-visualizar**: cada escrita com `dryRun: true` e `locationId`. Mostre o resumo.
 5. **Executar**: depois do sim, com `idempotencyKey` (ex.: `atlas-curso-<AAAAMMDDHHMM>`). Na ordem: curso, módulos, aulas, quiz, perguntas.
 6. **Conferir**: leia de novo (`list-categories`, `list-lessons`, `get-quiz-questions`, `list-enrollments`).
-7. **Tela, se preciso**: vídeo da aula, grupo e canal, portal. Passo a passo de `references/telas.md`.
+7. **Tela, se preciso**: vídeo da aula, grupo e canal, portal. Passo a passo de `conhecimento:atlas-cursos-e-comunidade/telas`.
 
 ## Outras áreas
 
@@ -82,11 +84,11 @@ As operações de cursos exigem a versão 3 da API. O servidor do conector coloc
 - Automação que libera curso depois de pagar ou ao receber tag: `atlas-automacoes`.
 - Post nas redes sociais (Instagram, Facebook): `atlas-social-e-reputacao`.
 - Página de vendas do curso: `atlas-sites-e-blog`.
-- Achar o contato do aluno: `references/_comum/achar-contato.md`; cadastro novo: `atlas-contatos`.
+- Achar o contato do aluno: `conhecimento:comum/achar-contato`; cadastro novo: `atlas-contatos`.
 - Outro pedido: devolva ao `atlas-atendente`.
 
 ## Entrega
 
 - O que foi criado ou mudado, com o estado (rascunho ou publicado) e a árvore final do curso.
-- Link da tela do curso ou do portal (endereço de `references/telas.md`).
+- Link da tela do curso ou do portal (endereço de `conhecimento:atlas-cursos-e-comunidade/telas`).
 - O que depende do cliente: subir vídeos, publicar, conferir o portal no celular, avisar os alunos.

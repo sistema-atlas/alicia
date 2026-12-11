@@ -9,13 +9,15 @@ metadata:
 
 # Conta, equipe e marca
 
+Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre, com ou sem o conector de conhecimento). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
+
 Mantém a base da conta do cliente em ordem: quem acessa e o que cada um vê, dados da empresa, números, marca e integrações. Também guia a montagem de uma conta nova, chamando as skills de cada etapa.
 
 ## Antes de começar
 
 **Jeito de responder:** curto, no máximo uma pergunta no fim, sem falar de ferramentas, modos ou permissões da sessão (se o conector faltar, uma linha pedindo para ligar o Atlas CRM e siga com o que der), sem emoji e sem exclamação.
 
-1. Leia `references/_comum/regras-de-seguranca.md` (sempre) e `references/_comum/aprovacao.md`.
+1. Leia `conhecimento:comum/regras-de-seguranca` (sempre) e `references/_comum/aprovacao.md`.
 2. Confirme a conta: `list_locations`, nome confirmado, `locationId` em toda chamada.
 3. Para usuários e permissões, confirme que quem pede é o dono ou administrador da conta.
 
@@ -36,18 +38,18 @@ Mantém a base da conta do cliente em ordem: quem acessa e o que cada um vê, da
 | Tarefa | Caminho | Onde está |
 | --- | --- | --- |
 | Dados da empresa (ler) | MCP `get-location` | `references/operacoes.md` |
-| Dados da empresa (mudar) | Navegador (não há operação de escrita para esta conexão) | `references/telas.md` |
-| Ver um usuário, papel e permissões | MCP `get-user` | `references/operacoes.md`, `references/papeis-e-permissoes.md` |
+| Dados da empresa (mudar) | Navegador (não há operação de escrita para esta conexão) | `conhecimento:atlas-conta-e-equipe/telas` |
+| Ver um usuário, papel e permissões | MCP `get-user` | `references/operacoes.md`, `conhecimento:atlas-conta-e-equipe/papeis-e-permissoes` |
 | Listar a equipe desta conta | Tela Configurações > Usuários (`settings/users`). Pelo MCP só a busca de uma pessoa por e-mail, conferindo a conta | `references/operacoes.md` > Achar um usuário |
-| Criar usuário | Navegador (a senha é digitada pelo cliente na tela) | `references/telas.md` |
-| Mudar papel e permissões | MCP `get-user` e `update-user` com o objeto `permissions` completo, ou navegador | `references/operacoes.md`, `references/papeis-e-permissoes.md` |
+| Criar usuário | Navegador (a senha é digitada pelo cliente na tela) | `conhecimento:atlas-conta-e-equipe/telas` |
+| Mudar papel e permissões | MCP `get-user` e `update-user` com o objeto `permissions` completo, ou navegador | `references/operacoes.md`, `conhecimento:atlas-conta-e-equipe/papeis-e-permissoes` |
 | Tirar o acesso de alguém | Navegador (`settings/users`), preferindo desativar ou tirar só desta conta. `delete-user` só se a pessoa existe apenas nesta conta | idem |
 | Números de telefone (listar) | MCP `active-numbers` | `references/operacoes.md` |
-| Comprar número | Navegador, o cliente compra | `references/telas.md` |
-| Marca: cores, fontes, logos | MCP `list-design-kits`, `get-design-kit`, `update-design-kit`, `create-design-kit`, `set-default-design-kit` | `references/operacoes.md`, `references/marca.md` |
+| Comprar número | Navegador, o cliente compra | `conhecimento:atlas-conta-e-equipe/telas` |
+| Marca: cores, fontes, logos | MCP `list-design-kits`, `get-design-kit`, `update-design-kit`, `create-design-kit`, `set-default-design-kit` | `references/operacoes.md`, `conhecimento:atlas-conta-e-equipe/marca` |
 | Tom de voz da marca | MCP `list-brand-voices`, `get-brand-voice`, `update-brand-voice` | idem |
-| Integrações (Google, Facebook, pagamento, e-mail) | Navegador | `references/telas.md` |
-| Conta nova do zero | Checklist | `references/checklist-conta-nova.md` |
+| Integrações (Google, Facebook, pagamento, e-mail) | Navegador | `conhecimento:atlas-conta-e-equipe/telas` |
+| Conta nova do zero | Checklist | `conhecimento:atlas-conta-e-equipe/checklist-conta-nova` |
 
 ## Regras da área
 
@@ -58,7 +60,7 @@ Mantém a base da conta do cliente em ordem: quem acessa e o que cada um vê, da
 5. **Só usuários desta conta.** Não existe operação que liste usuários por conta. Nunca rode `search-users` sem `query`. Se uma leitura trouxer alguém sem o `locationId` da conta em `roles.locationIds`, descarte e não mostre. Para a lista da equipe, use a tela `settings/users`.
 5b. **`delete-user` apaga a pessoa de todas as contas**, não só desta. Se `roles.locationIds` tiver outra conta, ou o tipo não for de conta, **não use**: tire o acesso pela tela, de preferência desativando. Só quando a pessoa existe apenas nesta conta, e mesmo assim prefira desativar: `CONFIRMO ACESSO`, depois de decidir para quem vão os contatos e negócios dela.
 6. **Comprar número é dinheiro**: `CONFIRMO COBRANÇA` com número, país, tipo e custo mostrado na tela. Quem clica em comprar é o cliente. Nunca use a operação de compra do conector.
-7. **`update-design-kit` substitui a lista** de cores, fontes ou logos enviada. Para manter um item, mande ele com o `id`. Ver `references/marca.md`.
+7. **`update-design-kit` substitui a lista** de cores, fontes ou logos enviada. Para manter um item, mande ele com o `id`. Ver `conhecimento:atlas-conta-e-equipe/marca`.
 8. **Integrações**: o cliente faz o login e aceita as permissões do serviço de fora. O assistente nunca digita senha nem aceita termos pelo cliente.
 9. **Dados da empresa** (nome, endereço, fuso, moeda) aparecem em faturas, e-mails e agenda. A mudança é na tela Perfil da empresa; antes, explique o efeito (fuso muda horários da agenda e de relatórios) e peça aprovação simples.
 9b. **Mais usuários no plano, upgrade, cobrança da Atlas e pedidos de LGPD**: passe para uma pessoa da Atlas (regra 8 de `regras-de-seguranca.md`).
@@ -79,7 +81,7 @@ Mantém a base da conta do cliente em ordem: quem acessa e o que cada um vê, da
 - Domínio de e-mail e reputação de envio: `atlas-email-marketing`.
 - Domínio de site e páginas: `atlas-sites-e-blog`.
 - Funil e etapas: `atlas-funil-e-vendas`. Agenda: `atlas-agenda`. Campos: `atlas-campos-e-dados`.
-- Plano, cobrança ou cancelamento da Atlas: suporte humano (`references/_comum/glossario.md`).
+- Plano, cobrança ou cancelamento da Atlas: suporte humano (`conhecimento:comum/glossario`).
 - Outro pedido: devolva ao `atlas-atendente`.
 
 ## Entrega

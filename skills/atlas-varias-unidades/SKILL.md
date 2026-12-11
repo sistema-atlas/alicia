@@ -9,13 +9,15 @@ metadata:
 
 # Várias unidades
 
+Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre, com ou sem o conector de conhecimento). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
+
 Para quem enxerga mais de uma conta na Atlas: mostra as unidades pelo nome, compara os números delas lado a lado e copia campos, tags, agendas e outras configurações de uma unidade para outra, sempre dizendo em qual conta cada passo age.
 
 ## Antes de começar
 
 **Jeito de responder:** curto, no máximo uma pergunta no fim, sem falar de ferramentas, modos ou permissões da sessão (se o conector faltar, uma linha afirmativa, sem ponto de interrogação, pedindo para ligar o Atlas CRM e, logo depois, o plano em até três linhas: vou confirmar cada unidade pelo nome, ler uma por vez sem misturar dados e só então seguir), sem emoji e sem exclamação.
 
-1. Leia `references/_comum/regras-de-seguranca.md` (sempre) e `references/_comum/aprovacao.md`.
+1. Leia `conhecimento:comum/regras-de-seguranca` (sempre) e `references/_comum/aprovacao.md`.
 2. Rode `list_locations` e mostre as contas **pelo nome**. Se o cliente citou uma unidade, use `query` com o nome. Nunca leia uma conta que o cliente não escolheu.
 3. Guarde na conversa um mapa `nome da unidade = locationId` e repita o nome em cada passo.
 4. Use os operationIds de `references/operacoes.md`. Busca nova só se der erro de nome.
@@ -36,17 +38,17 @@ Para quem enxerga mais de uma conta na Atlas: mostra as unidades pelo nome, comp
 | Tarefa | Caminho | Onde está |
 | --- | --- | --- |
 | Listar as unidades | `list_locations` (com `query` quando o cliente diz o nome) | `references/operacoes.md` |
-| Comparar números | As mesmas leituras da skill `atlas-relatorios-e-dashboards`, uma rodada por conta | `references/comparar-unidades.md` |
-| Copiar campos sem opções, valores personalizados, tags | MCP, leitura em A e criação em B | `references/copiar-entre-unidades.md` |
+| Comparar números | As mesmas leituras da skill `atlas-relatorios-e-dashboards`, uma rodada por conta | `conhecimento:atlas-varias-unidades/comparar-unidades` |
+| Copiar campos sem opções, valores personalizados, tags | MCP, leitura em A e criação em B | `conhecimento:atlas-varias-unidades/copiar-entre-unidades` |
 | Copiar agendas, modelos de e-mail em HTML ou texto, perguntas da base de conhecimento, produtos e preços | MCP, com as pegadinhas de cada um | idem |
-| Campo de lista (com opções), funil e etapas, automações, páginas e sites, formulários e pesquisas, painéis | **Navegador** ou recurso de cópia da própria tela; nunca prometa | `references/telas.md` |
-| Copiar ou mover contatos | Só com pedido expresso e aprovação reforçada, com aviso de LGPD | `references/copiar-entre-unidades.md`, seção Contatos |
+| Campo de lista (com opções), funil e etapas, automações, páginas e sites, formulários e pesquisas, painéis | **Navegador** ou recurso de cópia da própria tela; nunca prometa | `conhecimento:atlas-varias-unidades/telas` |
+| Copiar ou mover contatos | Só com pedido expresso e aprovação reforçada, com aviso de LGPD | `conhecimento:atlas-varias-unidades/copiar-entre-unidades`, seção Contatos |
 
 ## Regras da área
 
 1. **Uma conta por chamada.** Cada `execute_operation` leva o `locationId` da conta em que age. Nunca misture dados de duas contas numa chamada, nem use um id (campo, tag, calendário, usuário, base) de uma conta na outra: ids não valem entre contas. Leia o id certo na conta de destino.
 2. **Toda etapa e toda aprovação dizem o nome da conta.** "Lendo na unidade Centro", "Vou criar na unidade Batel". Sem nome, não há aprovação válida.
-3. **Comparar é só leitura e só contagem.** Mesmo período, mesma definição e mesmos filtros em todas as contas; uma coluna por unidade. Nenhum nome, e-mail ou telefone de contato na comparação. Fórmulas: as de `atlas-relatorios-e-dashboards` (`references/calculos.md` daquela skill); não refaça outra conta de cabeça.
+3. **Comparar é só leitura e só contagem.** Mesmo período, mesma definição e mesmos filtros em todas as contas; uma coluna por unidade. Nenhum nome, e-mail ou telefone de contato na comparação. Fórmulas: as de `atlas-relatorios-e-dashboards` (`conhecimento:atlas-relatorios-e-dashboards/calculos` daquela skill); não refaça outra conta de cabeça.
 4. **Copiar configuração: leia em A, compare com B pelo nome, crie em B só o que falta.** Compare sem acento, sem maiúscula e sem espaço sobrando (na conta Atlas existem "disparo reativacao" e "disparo reativação" lado a lado). Item que já existe em B fica de fora e aparece na lista "já existe".
 5. **dryRun por item, aprovação por conta de destino.** Uma conta de destino: aprovação simples listando os itens. Mais de uma conta de destino no mesmo pedido, ou mais de 20 itens: aprovação reforçada `CONFIRMO MASSA`, listando cada conta e quantos itens vão para cada uma.
 6. **O que não dá pelo conector, diga que não dá.** Funil e etapas, automações, páginas, formulários e painéis não são criados pelo conector nesta conexão. Ofereça o navegador ou o recurso de copiar da própria tela, quando existir, e avise que alguns só aparecem para a equipe da Atlas.
@@ -65,7 +67,7 @@ Para quem enxerga mais de uma conta na Atlas: mostra as unidades pelo nome, comp
 1. **Contas**: `list_locations`, mostre os nomes e confirme as unidades envolvidas (origem e destino, ou as que entram na comparação). Uma pergunta por vez.
 2. **Entender**: comparar (qual período) ou copiar (o quê). Se o pedido for vago ("deixa as unidades iguais"), pergunte o que copiar primeiro.
 3. **Ler**: as mesmas leituras em cada conta, uma conta por vez, nomeando a conta.
-4. **Comparar**: tabela com uma coluna por unidade, no formato de `references/comparar-unidades.md`.
+4. **Comparar**: tabela com uma coluna por unidade, no formato de `conhecimento:atlas-varias-unidades/comparar-unidades`.
 5. **Copiar**: monte a lista "vai ser criado em B" e "já existe em B"; `dryRun: true` por item na conta B; aprovação no formato da regra 5.
 6. **Executar** só depois do sim, conta por conta, com `idempotencyKey` próprio (ex.: `atlas-unidades-tags-<conta>-202611031600`).
 7. **Conferir**: leia de novo em B e mostre o que ficou.

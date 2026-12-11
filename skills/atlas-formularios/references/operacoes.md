@@ -27,7 +27,7 @@ Resumo: o MCP **lê** formulários, pesquisas e envios. **Não existe operação
 - Para traduzir ID de campo em nome, cruze com `get-custom-fields`.
 - Dados pessoais vêm na resposta. Mostre só o que o cliente pediu.
 - Respostas de upload trazem a URL do arquivo num domínio técnico. Não mostre a URL crua: diga "arquivo enviado" e, se o cliente pedir, entregue o caminho da tela de Envios (Sites > Formulários > Envios) no domínio da conta.
-- Para achar o contato de um envio pelo nome, e-mail ou telefone: `references/_comum/achar-contato.md`.
+- Para achar o contato de um envio pelo nome, e-mail ou telefone: `conhecimento:comum/achar-contato`.
 
 ### get-surveys-submissions
 - Respostas de pesquisa. GET `/surveys/submissions`.

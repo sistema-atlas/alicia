@@ -112,7 +112,7 @@ Registro aceita `owners` (máximo 1) e `followers` (máximo 10), conforme o desc
 | `update-association` | Muda os rótulos | `associationId`, `firstObjectLabel`, `secondObjectLabel` | S |
 | `delete-association` | Apaga o tipo **e todas as ligações feitas com ele** | `associationId` | R `CONFIRMO EXCLUSÃO` |
 
-Ligar dois registros (`create-relation`) e ver ligações (`get-relations-by-record-id`): `references/objetos-e-ligacoes.md`.
+Ligar dois registros (`create-relation`) e ver ligações (`get-relations-by-record-id`): `conhecimento:atlas-campos-e-dados/objetos-e-ligacoes`.
 
 ## Escondido por permissão nesta conexão
 

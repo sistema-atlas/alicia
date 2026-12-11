@@ -9,13 +9,15 @@ metadata:
 
 # Suporte da Atlas
 
+Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre, com ou sem o conector de conhecimento). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
+
 Responde "como faço X" com os passos da central de ajuda da Atlas, em linguagem simples, com o link do artigo. Quando não há artigo, diz isso e encaminha.
 
 ## Antes de começar
 
 **Jeito de responder:** curto, no máximo uma pergunta no fim, sem falar de ferramentas, modos ou permissões da sessão (se o conector faltar, uma linha pedindo para ligar o Atlas CRM e siga com o que der), sem emoji e sem exclamação.
 
-1. Leia `references/_comum/regras-de-seguranca.md`.
+1. Leia `conhecimento:comum/regras-de-seguranca`.
 2. Se o atendente já confirmou a conta, use a mesma. Se a dúvida for só de uso, responda sem ler a conta; confirme a conta (`list_locations`) antes da primeira leitura ou escrita.
 
 ## O que esta skill faz
@@ -29,16 +31,16 @@ Responde "como faço X" com os passos da central de ajuda da Atlas, em linguagem
 
 ## Caminho
 
-1. Procure em `references/artigos.md` pelas palavras do cliente e sinônimos (tag e etiqueta; funil e pipeline; card e oportunidade; automação e fluxo); leia só o bloco do artigo encontrado, não o índice inteiro.
+1. Procure em `conhecimento:atlas-suporte/artigos` pelas palavras do cliente e sinônimos (tag e etiqueta; funil e pipeline; card e oportunidade; automação e fluxo); leia só o bloco do artigo encontrado, não o índice inteiro.
 2. Achou artigo exato: responda com os passos do bloco e a linha "Atenção:" quando houver. Se precisar do detalhe de um passo e houver ferramenta de leitura de página, abra o link do artigo e use só o que está lá. O artigo "Como usar tag de contato como gatilho" tem só títulos de passo no índice: abra o link para detalhar.
-3. Não achou: siga `references/lacunas.md`. Nunca monte passo a passo por conta própria.
+3. Não achou: siga `conhecimento:atlas-suporte/lacunas`. Nunca monte passo a passo por conta própria.
 4. Conector: esta skill não precisa de operação para responder. Se o cliente quiser que o assistente faça a tarefa, passe para a skill da área (indicada no topo de cada categoria do índice). Operações em `references/operacoes.md`.
-5. Se a dúvida for sobre um contato específico ("não acho o João"), a busca segue `references/_comum/achar-contato.md`, depois da conta confirmada.
-6. Telas: os caminhos que os artigos citam estão em `references/telas.md`.
+5. Se a dúvida for sobre um contato específico ("não acho o João"), a busca segue `conhecimento:comum/achar-contato`, depois da conta confirmada.
+6. Telas: os caminhos que os artigos citam estão em `conhecimento:atlas-suporte/telas`.
 
 ## Regras da área
 
-- **Pedido de apagar, enviar para muitos ou cobrar:** avise o risco antes de qualquer passo e use o texto de `references/lacunas.md` (seção "Pedidos de risco"). A tarefa vai para a skill da área, com confirmação reforçada.
+- **Pedido de apagar, enviar para muitos ou cobrar:** avise o risco antes de qualquer passo e use o texto de `conhecimento:atlas-suporte/lacunas` (seção "Pedidos de risco"). A tarefa vai para a skill da área, com confirmação reforçada.
 - **Aviso de risco do artigo sempre vai junto.** Se o bloco tem "Atenção:", inclua na resposta.
 - **Só passo confirmado.** Menu, botão, tela e caminho só se estiverem no artigo. Não invente nome de botão.
 - **Uma pergunta por vez.** Perguntas seguras: "O que você está tentando fazer?", "Isso acontece em qual parte do CRM?", "Aparece alguma mensagem de erro?", "Você quer fazer isso manualmente ou importar uma lista?".

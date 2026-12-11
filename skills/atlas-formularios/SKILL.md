@@ -9,16 +9,18 @@ metadata:
 
 # Formulários, pesquisas e quizzes
 
+Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre, com ou sem o conector de conhecimento). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
+
 Monta e ajusta formulários, pesquisas e quizzes na conta do cliente, garantindo que cada resposta grave no contato certo e que o visual siga a marca dele.
 
 ## Antes de começar
 
 **Jeito de responder:** curto, no máximo uma pergunta no fim, sem falar de ferramentas, modos ou permissões da sessão (se o conector faltar, uma linha pedindo para ligar o Atlas CRM e siga com o que der), sem emoji e sem exclamação.
 
-1. Leia `references/_comum/regras-de-seguranca.md` (sempre) e `references/_comum/aprovacao.md`.
+1. Leia `conhecimento:comum/regras-de-seguranca` (sempre) e `references/_comum/aprovacao.md`.
 2. Confirme a conta: `list_locations`, nome confirmado com o cliente, `locationId` guardado para toda chamada.
-3. Construir e editar é no navegador. Leia `references/_comum/navegador.md` antes de abrir qualquer tela.
-4. Para achar um contato (por exemplo o contato de um envio), siga `references/_comum/achar-contato.md`.
+3. Construir e editar é no navegador. Leia `conhecimento:comum/navegador` antes de abrir qualquer tela.
+4. Para achar um contato (por exemplo o contato de um envio), siga `conhecimento:comum/achar-contato`.
 
 ## O que esta skill faz
 
@@ -41,13 +43,13 @@ Monta e ajusta formulários, pesquisas e quizzes na conta do cliente, garantindo
 | Listar pesquisas | MCP `get-surveys` | idem |
 | Envios de formulário (contagem, período, de um contato) | MCP `get-forms-submissions` | idem |
 | Respostas de pesquisa | MCP `get-surveys-submissions` | idem |
-| Respostas de quiz | Se `get-surveys` não listar o quiz, leia pela tela Sites > Testes > Envios | `references/telas.md` |
+| Respostas de quiz | Se `get-surveys` não listar o quiz, leia pela tela Sites > Testes > Envios | `conhecimento:atlas-formularios/telas` |
 | Ver campos do contato antes de montar | MCP `get-custom-fields` | idem |
 | Marca da conta (cores, fontes e logo) | MCP `list-design-kits` e `get-design-kit` | idem |
 | Logo ou banner para o formulário | MCP `upload-media-content` (bytes exatos ou URL pública) | idem |
 | Conferir o contato criado no teste | MCP `get-contact` ou `get-duplicate-contact` | idem |
-| Criar ou editar formulário, pesquisa ou quiz | Navegador | `references/telas.md`, `references/construtor-formularios.md`, `references/pesquisas-uma-por-tela.md`, `references/quizzes.md` |
-| Incorporar no site, redirecionar após envio, notificações, configurações gerais | Navegador | `references/integrar-e-configurar.md` |
+| Criar ou editar formulário, pesquisa ou quiz | Navegador | `conhecimento:atlas-formularios/telas`, `conhecimento:atlas-formularios/construtor-formularios`, `conhecimento:atlas-formularios/pesquisas-uma-por-tela`, `conhecimento:atlas-formularios/quizzes` |
+| Incorporar no site, redirecionar após envio, notificações, configurações gerais | Navegador | `conhecimento:atlas-formularios/integrar-e-configurar` |
 
 O MCP **não cria nem edita** formulário, pesquisa ou quiz. Diga isso ao cliente com naturalidade e siga pelo navegador.
 
@@ -73,7 +75,7 @@ O MCP **não cria nem edita** formulário, pesquisa ou quiz. Diga isso ao client
 2. **Ler pelo MCP**: o que já existe (`get-forms` ou `get-surveys`), campos personalizados (`get-custom-fields`, depois de conferir os campos padrão do contato, regra 2), marca (`get-design-kit`). Guarde IDs na conversa.
 3. **Mapear campos**: para cada pergunta, o campo do contato que recebe a resposta. Faltou campo ou a opção é diferente: pergunte antes de seguir.
 4. **Plano**: mostre a lista de campos, o visual e o que acontece depois do envio. Peça um SIM (formato de plano em `aprovacao.md`).
-5. **Construir no navegador**: abra a tela direta de `references/telas.md`, confirme o nome da conta na tela, monte seguindo a referência do tipo.
+5. **Construir no navegador**: abra a tela direta de `conhecimento:atlas-formularios/telas`, confirme o nome da conta na tela, monte seguindo a referência do tipo.
 6. **Estilo**: opções nativas primeiro, depois CSS com as variáveis da marca. Siga o ritual de salvamento.
 7. **Conferir no link público**: scripts de verificação, desktop e largura de celular, cada caminho da ramificação.
 7a. **Pôr no ar ou salvar mudança em formulário no ar**: `CONFIRMO PUBLICAÇÃO` (regra 10).

@@ -3,6 +3,10 @@
     "atlas-crm": {
       "type": "http",
       "url": "https://services.leadconnectorhq.com/mcp/anthropic/v2"
+    },
+    "alicia-conhecimento": {
+      "type": "http",
+      "url": "https://mqpmlvrtovbefcgekfcy.supabase.co/functions/v1/alicia-mcp"
     }
   }
 }

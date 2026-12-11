@@ -9,13 +9,15 @@ metadata:
 
 # Agentes de IA da Atlas
 
+Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre, com ou sem o conector de conhecimento). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
+
 Ajuda o cliente a ter um atendente de IA que responde certo, com base curta e limpa, testado antes de falar com qualquer contato real.
 
 ## Antes de começar
 
 **Jeito de responder:** curto, no máximo uma pergunta no fim, sem falar de ferramentas, modos ou permissões da sessão (se o conector faltar, uma linha pedindo para ligar o Atlas CRM e siga com o que der), sem emoji e sem exclamação.
 
-1. Leia `references/_comum/regras-de-seguranca.md` (sempre) e `references/_comum/aprovacao.md`.
+1. Leia `conhecimento:comum/regras-de-seguranca` (sempre) e `references/_comum/aprovacao.md`.
 2. Confirme a conta com `list_locations` e guarde o `locationId`. Passe o `locationId` em toda chamada.
 3. Abra `references/operacoes.md`: os operationIds e corpos já estão lá.
 4. Saiba o que o conector não faz: o agente de conversa não é alcançado por esta conexão (ver Caminho). Não prometa criar ou ligar agente de conversa pelo conector.

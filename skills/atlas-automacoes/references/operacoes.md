@@ -43,7 +43,7 @@ Observação geral: o `dryRun` devolve `authorizationVerified: false`. A pré-vi
 ### get-contact
 - Faz: lê um contato pelo ID (tags, campos, não perturbe, responsável).
 - Parâmetro obrigatório: `contactId`.
-- Uso aqui: diagnóstico de "por que não entrou". Contato só por nome: `atlas-contatos` (`search-contacts-advanced`), ver `references/_comum/achar-contato.md`. Notas: `atlas-contatos` (`get-all-notes`) (tem a tag? o campo está preenchido? está em não perturbe?).
+- Uso aqui: diagnóstico de "por que não entrou". Contato só por nome: `atlas-contatos` (`search-contacts-advanced`), ver `conhecimento:comum/achar-contato`. Notas: `atlas-contatos` (`get-all-notes`) (tem a tag? o campo está preenchido? está em não perturbe?).
 - kind: read. Aprovação: não.
 
 ### get-duplicate-contact

@@ -9,16 +9,18 @@ metadata:
 
 # Rastreamento e origem dos leads
 
+Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre, com ou sem o conector de conhecimento). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
+
 Duas metades: **instalar** o que mede (pixel, Google Analytics, UTM, campos de origem) e **ler** de onde vieram os leads e as vendas.
 
 ## Antes de começar
 
 **Jeito de responder:** curto, no máximo uma pergunta no fim, sem falar de ferramentas, modos ou permissões da sessão (se o conector faltar, uma linha pedindo para ligar o Atlas CRM e siga com o que der), sem emoji e sem exclamação.
 
-1. Leia `references/_comum/regras-de-seguranca.md` (sempre) e `references/_comum/aprovacao.md`.
+1. Leia `conhecimento:comum/regras-de-seguranca` (sempre) e `references/_comum/aprovacao.md`.
 2. Confirme a conta: `list_locations`, nome confirmado, `locationId` em toda chamada.
-3. Instalação de código é navegador: leia `references/_comum/navegador.md`.
-4. Para achar um lead pelo nome, e-mail ou telefone: `references/_comum/achar-contato.md`.
+3. Instalação de código é navegador: leia `conhecimento:comum/navegador`.
+4. Para achar um lead pelo nome, e-mail ou telefone: `conhecimento:comum/achar-contato`.
 
 ## O que esta skill faz
 
@@ -38,18 +40,18 @@ Ler:
 
 | Tarefa | Caminho | Detalhe |
 | --- | --- | --- |
-| Pixel do Meta ou tag do Google no funil ou site inteiro | Navegador: funil ou site > Configurações > código de rastreamento do cabeçalho | `references/instalar-pixel-e-tags.md` |
+| Pixel do Meta ou tag do Google no funil ou site inteiro | Navegador: funil ou site > Configurações > código de rastreamento do cabeçalho | `conhecimento:atlas-rastreamento/instalar-pixel-e-tags` |
 | Pixel ou evento numa página só | Navegador: construtor da página > código de rastreamento | idem |
 | Pixel no formulário ou pesquisa | Navegador: configurações do construtor (Pixel do Facebook) | idem |
 | Ver os pixels ligados à conta de anúncios | MCP `fb-get-pixels` | `references/operacoes.md` |
-| Link com UTM | Montar na conversa; link curto com MCP `create-link` | `references/utm-e-campos-ocultos.md` |
+| Link com UTM | Montar na conversa; link curto com MCP `create-link` | `conhecimento:atlas-rastreamento/utm-e-campos-ocultos` |
 | Guardar UTM em campo do contato | Navegador (campo oculto no formulário); campo novo com `atlas-campos-e-dados` | idem |
-| Origem de um lead | Achar o contato (`_comum/achar-contato.md`), depois `get-contact` (`source`, `attributionSource`, `lastAttributionSource`) | `references/origem-dos-leads.md` |
+| Origem de um lead | Achar o contato (`_comum/achar-contato.md`), depois `get-contact` (`source`, `attributionSource`, `lastAttributionSource`) | `conhecimento:atlas-rastreamento/origem-dos-leads` |
 | Leads por origem no período | MCP `search-contacts-advanced` (filtro `source` e `dateAdded`, ler `total`) | idem |
 | Vendas por origem | MCP `search-opportunity` (`status: won`) e `search-opportunities-advanced`: `source` e `attributions` | idem |
 | Origem no envio do formulário | MCP `get-forms-submissions` (`others.eventData`) | idem |
-| Relatório de anúncios Meta e Google | MCP `fb-get-reporting`, `fb-get-reporting-list`, `fb-get-campaign-reporting`, `google-get-reporting`, `google-get-reporting-list`, `google-get-campaign-reporting` | `references/anuncios.md` |
-| Relatório de atribuição pronto, gráficos | Navegador: Relatórios ou painel com widget de origem | `references/telas.md` |
+| Relatório de anúncios Meta e Google | MCP `fb-get-reporting`, `fb-get-reporting-list`, `fb-get-campaign-reporting`, `google-get-reporting`, `google-get-reporting-list`, `google-get-campaign-reporting` | `conhecimento:atlas-rastreamento/anuncios` |
+| Relatório de atribuição pronto, gráficos | Navegador: Relatórios ou painel com widget de origem | `conhecimento:atlas-rastreamento/telas` |
 
 ## Regras da área
 
@@ -74,7 +76,7 @@ Instalar:
 
 Ler:
 1. Período e pergunta exata (leads, vendas, valor, campanha).
-2. MCP na ordem de `references/origem-dos-leads.md`. Poucas chamadas: use `total` das respostas, não pagine para contar.
+2. MCP na ordem de `conhecimento:atlas-rastreamento/origem-dos-leads`. Poucas chamadas: use `total` das respostas, não pagine para contar.
 3. Exclua do relatório registros de teste (tag `teste-assistente` ou nome começando em `TESTE`) e diga quantos excluiu.
 4. Diga qual data o filtro usou (contatos: data de criação, `dateAdded`; vendas: data em que virou ganha, `lastStatusChangeAt`, conferida item a item).
 5. Traduza os valores técnicos de origem (tabela em `origem-dos-leads.md`). Nunca mostre o valor cru.

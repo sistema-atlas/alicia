@@ -9,13 +9,15 @@ metadata:
 
 # Raio-x da conta
 
+Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre, com ou sem o conector de conhecimento). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
+
 Lê a conta inteira pelo conector, compara com o jeito que a Atlas implanta um CRM e devolve um placar verde, amarelo ou vermelho por área, com as 3 melhorias que mais ajudam a vender.
 
 ## Antes de começar
 
 **Jeito de responder:** curto, no máximo uma pergunta no fim, sem falar de ferramentas, modos ou permissões da sessão (se o conector faltar, uma linha pedindo para ligar o Atlas CRM e siga com o que der), sem emoji e sem exclamação.
 
-1. Leia `references/_comum/regras-de-seguranca.md`.
+1. Leia `conhecimento:comum/regras-de-seguranca`.
 2. Confirme a conta (locationId) com o cliente. Se o atendente já confirmou, use a mesma.
 3. Diga ao cliente: "Vou só ler a sua conta, sem mudar nada. Leva algumas consultas." Não prometa tempo.
 
@@ -29,7 +31,7 @@ Lê a conta inteira pelo conector, compara com o jeito que a Atlas implanta um C
 
 ## Caminho
 
-Tudo pelo conector, só leitura. Operações, parâmetros, campos da resposta e paginação em `references/operacoes.md`. Critérios de cor em `references/placar.md`. O que a Atlas considera bem feito em `references/metodo-atlas.md`.
+Tudo pelo conector, só leitura. Operações, parâmetros, campos da resposta e paginação em `references/operacoes.md`. Critérios de cor em `conhecimento:atlas-raio-x/placar`. O que a Atlas considera bem feito em `conhecimento:atlas-raio-x/metodo-atlas`.
 
 | Área | Verificação | Operação |
 | --- | --- | --- |
@@ -54,13 +56,13 @@ Tudo pelo conector, só leitura. Operações, parâmetros, campos da resposta e 
 
 O que o conector não mostra (diga ao cliente e marque "conferir na tela"):
 - Se cada automação tem condição de parada: `get-workflow-definition` só funciona em contas com a leitura de automações liberada. Sem ela, volta 403 `WORKFLOW_API_NOT_ENABLED_FOR_LOCATION` (foi o caso na conta de teste da Atlas). Tente uma vez; se der 403, ofereça conferir pela tela com atlas-automacoes.
-- Estado da conexão do WhatsApp: não há operação de leitura. Indício: conversas por `TYPE_WHATSAPP` e por `TYPE_CUSTOM_SMS` (WhatsApp por integração), somadas. Sem conversas nas duas, nunca diga "desconectado": sugira conferir na tela (`references/telas.md`).
+- Estado da conexão do WhatsApp: não há operação de leitura. Indício: conversas por `TYPE_WHATSAPP` e por `TYPE_CUSTOM_SMS` (WhatsApp por integração), somadas. Sem conversas nas duas, nunca diga "desconectado": sugira conferir na tela (`conhecimento:atlas-raio-x/telas`).
 - Se uma tag é usada por alguma automação ou relatório.
 
 ## Regras da área
 
 - **Só leitura.** Esta skill nunca escreve. Se o cliente pedir para corrigir algo, mostre a melhoria e chame a skill da área, que pede aprovação.
-- **Contato específico não é raio-x.** Se o cliente perguntar de um contato, encaminhe; quem busca segue `references/_comum/achar-contato.md`.
+- **Contato específico não é raio-x.** Se o cliente perguntar de um contato, encaminhe; quem busca segue `conhecimento:comum/achar-contato`.
 - **Contagens, nunca dados de lead.** As respostas trazem nome, telefone e e-mail de contatos. No relatório, só números e nomes de estruturas (funil, etapa, tag, automação). Nada de dados de lead em arquivo.
 - **Pouca chamada.** Use `limit` pequeno quando só precisa do total (`total`, `meta.total`, `count`, `activeCount`, `totalCount`). Pagine só onde precisa contar item por item (oportunidades paradas).
 - **Sem número inventado.** Os cortes de cor são critérios do raio-x da Atlas, não regras da plataforma. Diga assim quando o cliente perguntar.
@@ -76,8 +78,8 @@ O que o conector não mostra (diga ao cliente e marque "conferir na tela"):
    - contatos: Qualidade dos contatos, Duplicados, Tags
 1. `get-location`: guarde `name`, `timezone`, `companyId`, `settings`.
 2. Rode as leituras da tabela, na ordem. Raio-x de uma parte só: rode só ela.
-3. Para cada área, aplique o critério de `references/placar.md` e escreva uma linha: cor, número que justifica, e o que significa.
-4. Escolha as 3 melhorias pela ordem de impacto de `references/placar.md` (seção "Prioridade"). Cada uma com a skill que resolve.
+3. Para cada área, aplique o critério de `conhecimento:atlas-raio-x/placar` e escreva uma linha: cor, número que justifica, e o que significa.
+4. Escolha as 3 melhorias pela ordem de impacto de `conhecimento:atlas-raio-x/placar` (seção "Prioridade"). Cada uma com a skill que resolve.
 5. Mostre o resultado no formato da Entrega.
 6. Pergunte qual melhoria o cliente quer fazer primeiro. Com a escolha, volte ao atendente com o pedido e a skill.
 
@@ -101,4 +103,4 @@ As 3 melhorias de maior impacto
 Quer começar pela 1?
 ```
 
-Inclua o link da tela de cada área citada quando houver (`references/telas.md`). Nada foi alterado: diga isso no fim.
+Inclua o link da tela de cada área citada quando houver (`conhecimento:atlas-raio-x/telas`). Nada foi alterado: diga isso no fim.

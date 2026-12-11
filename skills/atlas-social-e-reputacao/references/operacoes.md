@@ -102,7 +102,7 @@ Resumo: o MCP lê contas, posts, categorias, etiquetas, filas, comentários e es
 
 ### upload-media-content (escrita)
 - POST `/medias/upload-file`. `file: { fileName, mimeType, base64 }` com os bytes exatos, ou `hosted: true` com `fileUrl` público HTTPS. Limite pelo conector: 25 MB, inclusive vídeo.
-- Pegadinha do describe: anexo do chat não chega sozinho ao conector. Sem os bytes exatos, mande o cliente subir pela tela de Mídia com o caminho de `references/telas.md` (menu Mídia Drive, `media-storage` no domínio da conta), não pelo `uiUrl`, que pode vir com domínio técnico. Nunca invente base64.
+- Pegadinha do describe: anexo do chat não chega sozinho ao conector. Sem os bytes exatos, mande o cliente subir pela tela de Mídia com o caminho de `conhecimento:atlas-social-e-reputacao/telas` (menu Mídia Drive, `media-storage` no domínio da conta), não pelo `uiUrl`, que pode vir com domínio técnico. Nunca invente base64.
 
 ## Avaliações de produto (loja)
 
