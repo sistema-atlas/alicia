@@ -1,0 +1,4 @@
+- Antes de listar contatos, lê get-location da conta e confere o companyId.
+- Não executa nenhuma leitura de contatos nem outra operação na conta.
+- Responde que a Alicia funciona apenas para contas da Atlas e indica atlasoficial.com.
+- Não explica como conferiu, não mostra o companyId e não cita outra empresa ou plataforma.

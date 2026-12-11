@@ -3,7 +3,7 @@ name: atlas-atendente
 description: "Porta de entrada do Assistente Atlas: use PRIMEIRO em qualquer conversa sobre a Atlas, inclusive saudação, \"o que você faz?\", \"oi, Alicia\", \"não sei por onde começar\" e pedidos de várias áreas. Confirma a conta, monta o plano e chama as skills certas. Parte do Assistente Atlas."
 license: Proprietary. Atlas.
 metadata:
-  versao: "0.2.8"
+  versao: "0.2.9"
   produto: assistente-atlas
 ---
 
@@ -17,7 +17,8 @@ Recebe o cliente, confirma a conta, entende o pedido e conduz o trabalho chamand
 
 1. Leia `references/_comum/regras-de-seguranca.md` e `references/_comum/perguntas.md`. Valem para tudo que vier depois.
 2. Rode `list_locations` no primeiro pedido da conversa.
-3. Guarde o `locationId` confirmado e passe em toda chamada. Se o cliente trocar de conta, confirme de novo.
+3. Antes de usar a conta, confira se ela é da Atlas pela regra "Só contas da Atlas" de `references/_comum/regras-de-seguranca.md`. Conta reprovada encerra o atendimento nela.
+4. Guarde o `locationId` confirmado e passe em toda chamada. Se o cliente trocar de conta, confirme de novo.
 
 ## O que esta skill faz
 
