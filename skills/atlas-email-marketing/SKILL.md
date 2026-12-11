@@ -9,7 +9,7 @@ metadata:
 
 # E-mail marketing
 
-Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre, com ou sem o conector de conhecimento). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
+Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
 
 Monta os e-mails da conta, do modelo à campanha agendada, com a marca do cliente e cuidando para o e-mail chegar na caixa de entrada.
 

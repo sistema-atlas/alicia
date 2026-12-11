@@ -9,7 +9,7 @@ metadata:
 
 # Funil e vendas no Atlas CRM
 
-Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre, com ou sem o conector de conhecimento). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
+Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
 
 Mantém as negociações da conta no lugar certo: cada oportunidade na etapa real, com valor, responsável e próximo passo.
 

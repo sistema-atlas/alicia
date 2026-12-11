@@ -9,7 +9,7 @@ metadata:
 
 # Agentes de IA da Atlas
 
-Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre, com ou sem o conector de conhecimento). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
+Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
 
 Ajuda o cliente a ter um atendente de IA que responde certo, com base curta e limpa, testado antes de falar com qualquer contato real.
 

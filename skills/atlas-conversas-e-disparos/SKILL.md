@@ -9,7 +9,7 @@ metadata:
 
 # Conversas e disparos
 
-Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre, com ou sem o conector de conhecimento). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
+Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
 
 Cuida da caixa de conversas da conta e de tudo que manda mensagem para contato: responder, agendar, montar template de WhatsApp oficial e preparar disparos sem queimar o número.
 

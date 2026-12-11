@@ -9,7 +9,7 @@ metadata:
 
 # Redes sociais e reputação
 
-Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre, com ou sem o conector de conhecimento). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
+Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
 
 Cuida do que a empresa publica nas redes e do que falam dela: posts, filas, comentários, avaliações do Google e avaliações de produto.
 

@@ -9,7 +9,7 @@ metadata:
 
 # Conta, equipe e marca
 
-Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre, com ou sem o conector de conhecimento). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
+Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
 
 Mantém a base da conta do cliente em ordem: quem acessa e o que cada um vê, dados da empresa, números, marca e integrações. Também guia a montagem de uma conta nova, chamando as skills de cada etapa.
 

@@ -9,7 +9,7 @@ metadata:
 
 # Suporte da Atlas
 
-Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre, com ou sem o conector de conhecimento). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
+Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
 
 Responde "como faço X" com os passos da central de ajuda da Atlas, em linguagem simples, com o link do artigo. Quando não há artigo, diz isso e encaminha.
 

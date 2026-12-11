@@ -9,7 +9,7 @@ metadata:
 
 # Relatórios e painéis
 
-Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre, com ou sem o conector de conhecimento). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
+Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
 
 Responde "como estão os números" lendo a conta pelo conector e calculando na conversa, e ensina ou monta os painéis nativos (Dashboards) e o relatório que chega por e-mail.
 

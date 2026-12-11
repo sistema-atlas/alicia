@@ -9,7 +9,7 @@ metadata:
 
 # Automações da Atlas
 
-Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre, com ou sem o conector de conhecimento). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
+Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
 
 Ajuda o cliente a entender o que cada automação faz, achar o defeito, colocar ou tirar contatos e montar automações novas sem quebrar a conta.
 

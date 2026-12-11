@@ -9,7 +9,7 @@ metadata:
 
 # Cursos, comunidade e portal do cliente
 
-Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre, com ou sem o conector de conhecimento). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
+Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
 
 Monta e mantém a área de membros da conta do cliente: cursos com módulos e aulas, quizzes, ofertas e acessos de alunos, posts nos canais da comunidade e as configurações do portal.
 

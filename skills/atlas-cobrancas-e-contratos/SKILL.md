@@ -9,7 +9,7 @@ metadata:
 
 # Cobranças, produtos e contratos
 
-Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre, com ou sem o conector de conhecimento). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
+Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
 
 Organiza o que a conta do cliente vende e cobra: produtos e preços, faturas e orçamentos, cupons, links de pagamento e contratos para assinar. Também lê vendas, pedidos e assinaturas para responder "quanto entrou".
 

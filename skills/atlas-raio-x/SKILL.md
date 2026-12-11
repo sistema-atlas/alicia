@@ -9,7 +9,7 @@ metadata:
 
 # Raio-x da conta
 
-Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre, com ou sem o conector de conhecimento). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
+Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
 
 Lê a conta inteira pelo conector, compara com o jeito que a Atlas implanta um CRM e devolve um placar verde, amarelo ou vermelho por área, com as 3 melhorias que mais ajudam a vender.
 

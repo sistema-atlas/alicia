@@ -9,7 +9,7 @@ metadata:
 
 # Várias unidades
 
-Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre, com ou sem o conector de conhecimento). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
+Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
 
 Para quem enxerga mais de uma conta na Atlas: mostra as unidades pelo nome, compara os números delas lado a lado e copia campos, tags, agendas e outras configurações de uma unidade para outra, sempre dizendo em qual conta cada passo age.
 

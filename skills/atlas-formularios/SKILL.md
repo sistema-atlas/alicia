@@ -9,7 +9,7 @@ metadata:
 
 # Formulários, pesquisas e quizzes
 
-Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre, com ou sem o conector de conhecimento). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
+Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
 
 Monta e ajusta formulários, pesquisas e quizzes na conta do cliente, garantindo que cada resposta grave no contato certo e que o visual siga a marca dele.
 

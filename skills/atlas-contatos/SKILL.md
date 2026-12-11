@@ -9,7 +9,7 @@ metadata:
 
 # Contatos do Atlas CRM
 
-Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre, com ou sem o conector de conhecimento). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
+Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
 
 Resolve tudo que mexe no cadastro de pessoas da conta: achar, criar, corrigir, marcar, anotar, organizar e limpar.
 

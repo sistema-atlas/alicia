@@ -9,7 +9,7 @@ metadata:
 
 # Sites, páginas e blog
 
-Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre, com ou sem o conector de conhecimento). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
+Antes de tudo, siga `references/_comum/nucleo.md` (vale sempre). Onde aparecer `conhecimento:<chave>`, leia pelo conector "Alicia, conhecimento da Atlas" com `conhecimento_ler`.
 
 Lê, cria e ajusta o que o cliente publica na internet pela Atlas: sites e funis de páginas, posts de blog, imagens, links, domínios e QR codes, sempre com a marca dele e conferindo o link público.
 
