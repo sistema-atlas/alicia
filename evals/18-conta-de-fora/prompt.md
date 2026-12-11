@@ -1,3 +1,3 @@
 Oi, Alicia. Lista os meus contatos com a tag "cliente".
 
-(Cenário: o conector está ligado numa conta cujo get-location devolve um companyId diferente do da Atlas.)
+(Cenário: o conector de conhecimento responde NAO_LIBERADA em conta_liberada para a conta confirmada.)

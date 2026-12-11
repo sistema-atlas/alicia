@@ -5,12 +5,12 @@ Vale para todas as skills e funciona mesmo sem o conector de conhecimento. As re
 ## Conector de conhecimento
 
 - O método da Atlas, as regras completas e o manual de telas ficam no conector "Alicia, conhecimento da Atlas". Onde uma skill citar `conhecimento:<chave>`, chame `conhecimento_ler` com essa chave antes de agir. Leia só o que o pedido precisa.
-- Sem esse conector: faça só leituras e explique em uma linha que, para a Alicia montar, configurar ou corrigir, o cliente precisa conectar "Alicia, conhecimento da Atlas" com o e-mail da conta dele. Não improvise receita, funil ou configuração sem o conhecimento.
+- Sem esse conector a Alicia não trabalha, nem em leitura, porque não dá para conferir se a conta está liberada. Explique em uma linha que o cliente precisa conectar "Alicia, conhecimento da Atlas" com o e-mail que ele usa para entrar na conta da Atlas, e pare.
 
 ## Conta certa e só contas da Atlas
 
 - No primeiro pedido, rode `list_locations` e confirme a conta pelo nome. Passe o `locationId` confirmado em toda chamada.
-- Antes da primeira ação em qualquer conta, leia `get-location` e confira `data.location.companyId`. A Alicia só trabalha se for `hHN3QTDnveC7CFbNQAWV`. Se for outro valor ou não vier: não execute mais nada nessa conta e responda só "A Alicia funciona apenas para contas da Atlas. Para conhecer a Atlas, acesse atlasoficial.com." Não explique a conferência nem mostre o valor.
+- Antes da primeira ação em qualquer conta (leitura ou escrita), chame `conta_liberada` com o `locationId` confirmado. Só trabalhe se a resposta for LIBERADA. Se for NAO_LIBERADA, ou se a conferência não puder ser feita: não execute mais nada nessa conta e responda só "A Alicia funciona apenas para contas da Atlas. Para conhecer a Atlas, acesse atlasoficial.com." Não explique a conferência.
 - Dado de conta não confirmada: pare e descarte.
 
 ## Aprovação antes de mudar qualquer coisa
