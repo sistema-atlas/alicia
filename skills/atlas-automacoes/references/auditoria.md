@@ -25,6 +25,7 @@ Variáveis entre chaves (ex.: `{{contact.first_name}}`) viram palavras: "o prime
 | 2 | Manda mensagem e não para quando o lead responde, agenda, compra ou é marcado perdido | Sem meta de conclusão, sem condição de saída, sem "parar ao responder" nas configurações | Alta |
 | 3 | Laço: a automação põe a tag ou muda o campo que é o próprio gatilho, ou duas automações se chamam | Ação "adicionar tag X" com gatilho "tag X adicionada"; automação A coloca em B e B coloca em A | Alta |
 | 4 | Duas automações publicadas no mesmo gatilho e mesmo filtro | Compare gatilhos de todas as publicadas (`get-workflow` + definição de cada uma) | Alta |
+| 4a | Automações quase iguais que só mudam pelo gatilho (uma por tag, por formulário, por etapa) | Mesmos passos e mesmas mensagens, gatilho diferente | Média: junte num fluxo só com todos os gatilhos e um If/else pela condição "Workflow Trigger", um ramo por gatilho (receitas.md, "Vários gatilhos, um fluxo só") |
 | 5 | Mensagem sem janela de horário | Envio sem configuração de horário e sem espera até horário comercial | Média |
 | 6 | WhatsApp oficial com texto livre fora da janela de atendimento | Envio de texto sem passo de verificação de janela de atendimento antes | Média |
 | 7 | Mensagens seguidas sem espera | Duas ações de envio em sequência sem espera entre elas | Média |
