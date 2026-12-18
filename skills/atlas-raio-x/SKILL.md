@@ -3,7 +3,7 @@ name: atlas-raio-x
 description: "Diagnóstico da conta no método Atlas, só leitura. Use quando o cliente pedir \"olha minha conta\", \"o que está errado\", \"o que posso melhorar\", \"raio-x\", \"auditoria\" ou não souber por onde começar; entrega um placar por área e as 3 melhorias de maior impacto. Parte do Assistente Atlas."
 license: Proprietary. Atlas.
 metadata:
-  versao: "0.2.2"
+  versao: "0.2.3"
   produto: assistente-atlas
 ---
 
@@ -56,6 +56,7 @@ O que o conector não mostra (diga ao cliente e marque "conferir na tela"):
 - Se cada automação tem condição de parada: `get-workflow-definition` só funciona em contas com a leitura de automações liberada. Sem ela, volta 403 `WORKFLOW_API_NOT_ENABLED_FOR_LOCATION` (foi o caso na conta de teste da Atlas). Tente uma vez; se der 403, ofereça conferir pela tela com atlas-automacoes.
 - Estado da conexão do WhatsApp: não há operação de leitura. Indício: conversas por `TYPE_WHATSAPP` e por `TYPE_CUSTOM_SMS` (WhatsApp por integração), somadas. Sem conversas nas duas, nunca diga "desconectado": sugira conferir na tela (`references/telas.md`).
 - Se uma tag é usada por alguma automação ou relatório.
+- Se há automações quase iguais que só mudam pelo gatilho (pelos nomes do `get-workflow` dá para suspeitar, ex.: "Boas-vindas - Instagram" e "Boas-vindas - Site"). Na Atlas uma automação aceita vários gatilhos e um If/else pela condição "Workflow Trigger" separa um ramo por gatilho: sugira juntar com atlas-automacoes.
 
 ## Regras da área
 

@@ -15,6 +15,7 @@ Regras para todas:
 - **Conta com a integração de WhatsApp da Atlas:** o passo "WhatsApp" das receitas vira um passo de SMS. Para escolher o número, um passo de SMS só com `#sw|N` (N é a Ref. do número no painel), depois um passo "Esperar" de **10 segundos** e só então a mensagem. Sem a espera, a mensagem sai pelo número que estava ativo antes da troca. Cada mensagem tem o seu próprio `#sw|N` e a sua espera. `#attcontato` (atualiza nome e foto do contato, não manda mensagem) não precisa de espera. Template oficial: `#sw|N`, espera de 10 segundos e o passo de SMS com `#template|nome|PARAM_1`. Botões e listas: comandos de `atlas-conversas-e-disparos/references/lista-e-botoes.md`. Detalhe em `atlas-conversas-e-disparos/references/whatsapp-da-atlas.md`. Para o cliente, sempre "integração de WhatsApp da Atlas".
 - Mensagem recorrente para **grupo** de WhatsApp não é automação: é o painel da integração (Grupos > Mensagens programadas), na `atlas-conversas-e-disparos`.
 - Mensagens só em horário comercial ("Janela de tempo" nas configurações da automação, ou "Esperar" até o horário).
+- **Vários gatilhos, um fluxo só.** Se o mesmo fluxo serve para mais de um gatilho, não crie uma automação por gatilho: veja a seção "Vários gatilhos, um fluxo só" no fim deste arquivo.
 
 ---
 
@@ -124,6 +125,31 @@ Regras para todas:
   1. "Esperar" 2 horas (dentro do horário comercial).
   2. "WhatsApp" com o link da pesquisa (pesquisa criada pela skill `atlas-formularios`).
 - Para quando: fim do fluxo.
+
+---
+
+## Vários gatilhos, um fluxo só
+
+Quando duas ou mais automações seriam iguais e só muda o gatilho (ex.: uma por tag, uma por formulário, uma por etapa do funil), junte tudo numa automação só.
+
+- Gatilhos: adicione todos os gatilhos na mesma automação, cada um com o seu filtro.
+- Logo depois dos gatilhos: um nó "If/else" pela condição "Workflow Trigger". Essa condição mostra qual gatilho trouxe o contato para aquela automação.
+- Um ramo por gatilho. O que é igual para todos fica antes do If/else ou depois que os ramos se juntam; só o que muda fica dentro de cada ramo.
+- O "Workflow Trigger" sabe qual gatilho disparou mesmo que o contato tenha outras tags. Não troque por um If/else de tag.
+- Não crie uma automação por gatilho quando só o gatilho muda. Já existem automações assim na conta: proponha juntar numa nova em rascunho, publicar a nova e pausar as antigas com `CONFIRMO PUBLICAÇÃO`.
+- Fonte: regra da equipe da Atlas (17/12/2026); rótulo "Workflow Trigger" visto em fluxos da conta Atlas (roteador de agentes, tickets). Nome exato das opções dentro da condição (a conferir no navegador).
+
+Exemplo (texto para o cliente):
+
+```
+Automação: Boas-vindas por origem
+Começa quando: tag "origem-instagram" adicionada, OU tag "origem-site" adicionada, OU formulário "Contato" enviado
+1. Se veio pela tag "origem-instagram": WhatsApp de boas-vindas do Instagram
+   Se veio pela tag "origem-site": WhatsApp de boas-vindas do site
+   Se veio pelo formulário "Contato": WhatsApp de boas-vindas do formulário
+2. Todos: cria oportunidade em "Novo lead"
+Para quando: fim do fluxo
+```
 
 ---
 
